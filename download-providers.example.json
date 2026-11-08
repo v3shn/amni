@@ -1,0 +1,19 @@
+[
+  {
+    "id": "api-one",
+    "platforms": ["youtube", "instagram"],
+    "endpoint": "https://YOUR_FIRST_PROVIDER.example/api/download",
+    "method": "GET",
+    "queryParam": "url",
+    "keyHeader": "x-api-key",
+    "keyEnv": "PROVIDER_ONE_API_KEY"
+  },
+  {
+    "id": "api-two",
+    "platforms": ["youtube", "instagram"],
+    "endpoint": "https://YOUR_SECOND_PROVIDER.example/api/download",
+    "method": "POST",
+    "queryParam": "url",
+    "formatParam": "type"
+  }
+]

@@ -1,0 +1,10 @@
+'use strict';
+const fs = require('node:fs');
+const { loadConfig } = require('../lib/config');
+const config = loadConfig();
+for (const dependency of ['@whiskeysockets/baileys', 'express', 'sharp']) require.resolve(dependency);
+console.log(`✅ ${config.name} by ${config.creator}: configuration valid`);
+console.log(`✅ ${config.sessions.length} session(s), command prefix "${config.prefix}"`);
+console.log(`✅ API mode: ${config.mode}, Node.js ${process.version}`);
+console.log(fs.existsSync('.env') ? '✅ .env exists' : 'ℹ️ Copy .env.example to .env to configure AMNI');
+console.log(`✅ ${config.downloadProviders.length} configured external downloader API(s) + optional local yt-dlp fallback`);

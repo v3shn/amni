@@ -1,0 +1,10 @@
+.git
+node_modules
+.env
+.env.*.tmp
+config.env
+data
+*.log
+.cache
+*.zip
+coverage
